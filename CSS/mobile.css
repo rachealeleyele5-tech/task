@@ -1,0 +1,443 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Udemy Sans", "Noto Sans JP", Vazirmatn, "SF Pro Text", -apple-system, BlinkMacSystemFont, Roboto, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"
+    ;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    width: 100%;
+    border: 2px solid whitesmoke;
+    padding: 1rem;
+    box-shadow: 0px 0px 0px 5px whitesmoke;
+    color: gray;
+}
+
+.image img {
+    width: 90px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    gap: 1.1rem;
+    font-size: 1em;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav li {
+    list-style: none;
+    margin-top: .5rem;
+}
+
+.input {
+    border: 1px solid black;
+    width: 430px;
+    padding: .2rem;
+    margin-top: .5rem;
+    border-radius: 20px;
+}
+
+.input span {
+    align-items: center;
+    padding: .4rem;
+    font-size: 1em;
+}
+
+nav input {
+    align-items: center;
+    border: none;
+    padding: .4rem;
+    font-size: 1.1rem;
+}
+
+.icons {
+    margin: .3rem;
+    display: none;
+    color: #000;
+}
+
+nav a {
+    border: 1px solid blueviolet;
+    padding: .6rem;
+    color: blueviolet;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.733);
+}
+
+.image1 img {
+    width: 600px;
+}
+
+.no {
+    width: 10px;
+    background-color: black;
+    height: 10px;
+    border-radius: 50%;
+}
+
+section {
+    background-color: rgb(249, 250, 252);
+}
+
+.wrappper {
+    width: 100%;
+}
+
+.contrast h1 {
+    margin-bottom: 90px;
+    margin-top: 0;
+    text-align: center;
+}
+
+.content-wrapper {
+    position: relative;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.content-wrapper img {
+    width: 100%;
+    height: 600px;
+}
+
+.contrast {
+    padding: 5px;
+    position: absolute;
+    top: 30%;
+    left: 4%;
+}
+
+.contrast h2 {
+    font-size: 1.5em;
+    font-family: "Udemy Sans", "Noto Sans JP", Vazirmatn, "SF Pro Text", -apple-system, BlinkMacSystemFont, Roboto, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-weight: 400;
+    padding-bottom: .8rem;
+    width: 80%;
+}
+
+.cntainer {
+    display: flex;
+}
+
+.image33 img {
+    width: 150px;
+    height: 50px;
+}
+
+.image34 img {
+    width: 120px;
+    height: 50px;
+}
+
+.foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-bottom: 2px solid whitesmoke;
+    background-color: rgb(42, 43, 63);
+}
+
+.foot h1 {
+    font-size: 1.2em;
+    /* margin-bottom: 2em; */
+}
+
+.foot ul {
+    display: flex;
+    /* gap: 1rem; */
+}
+
+.foot li {
+    list-style: none;
+    gap: 1rem;
+}
+
+.foot a {
+    color: rgb(171, 153, 177);
+    text-decoration: none;
+}
+
+.foot1 {
+    padding: 3rem;
+    background-color: rgb(42, 43, 63);
+}
+
+.carry img {
+    width: 30px;
+}
+
+.foot1 h3 {
+    margin-bottom: 2rem;
+}
+
+.foot-contain {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    /* padding: 3rem; */
+    gap: 1.5rem;
+}
+
+.foot-contain p {
+    margin-bottom: 1.3rem;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.foot-contain a {
+    text-decoration: none;
+    color: #fff;
+    font-size: .8em;
+}
+
+.contain1 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain2 {
+    width: 90%;
+    line-height: 1.5rem;
+}
+
+.contain3 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain4 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain5 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain6 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain7 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain8 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.foot2 {
+    border-bottom: 1px solid white;
+    background-color: rgb(32, 34, 48);
+    color: #fff;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 2rem;
+    justify-content: center;
+}
+
+.foot2 p {
+    margin-bottom: 1.5rem;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.foot2 a {
+    text-decoration: none;
+    color: #fff;
+    font-size: .8em;
+}
+
+.contact1 {
+    width: 80%;
+    line-height: 1.5em;
+}
+
+.contact2 {
+    width: 80%;
+    line-height: 1.5em;
+}
+
+.contact3 {
+    width: 80%;
+    line-height: 1.5em;
+}
+
+.contact4 {
+    width: 80%;
+    line-height: 1.5em;
+}
+
+.image3 img {
+    width: 75px;
+}
+
+.carry img {
+    width: 30px;
+}
+
+.carry {
+    color: #fff;
+}
+
+.last {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .9rem;
+    color: #fff;
+    margin: 0;
+    background-color: rgb(32, 34, 48);
+    width: 100%;
+}
+
+.last p {
+    /* color: #000; */
+    font-size: .9em;
+}
+
+.last-content a {
+    color: #fff;
+    text-decoration: none;
+    font-size: .9em;
+}
+
+.carry span {
+    font-size: .9em;
+}
+
+.carry img {
+    color: #fff;
+}
+
+@media (max-width:525px) {
+    nav {
+        width: 100%;
+        padding: 1.2rem;
+        /* display: block; */
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .icon {
+        display: flex;
+    }
+
+    .icons {
+        display: block;
+    }
+
+    .contrast {
+        top: 80%;
+        left: 0;
+        padding-left: 3%;
+        padding-top: 2%;
+        width: 100%;
+        align-items: center;
+        margin: 20px;
+    }
+
+    .contrast h2 {
+        font-size: 12px;
+        font-weight: 300;
+        width: 100%;
+    }
+
+    .search {
+        top: 80%;
+        left: 0;
+        padding-left: 3%;
+        padding-top: 2%;
+        width: 100%;
+    }
+
+    .contrast h1 {
+        font-size: 12px;
+        font-weight: 300;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .content-wrapper img {
+        width: 100%;
+        height: 300px;
+    }
+
+    footer {
+        width: 100%;
+        display: block;
+        margin-top: 55%;
+    }
+
+    .foot {
+        display: block;
+        width: 100%;
+        padding: 1rem;
+        font-size: .9em;
+    }
+
+    .foot h1 {
+        padding-left: 12px;
+    }
+
+    .foot ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: .5rem;
+        padding: 20px;
+        justify-content: center;
+    }
+
+    .foot img {
+        width: 100px;
+    }
+
+    .foot-contain {
+        display: block;
+    }
+
+    .foot1 {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .foot1 h1 {
+        width: 50%;
+        padding: 10px;
+        font-size: .8em;
+    }
+
+    .foot2 {
+        width: 100%;
+        display: block;
+    }
+
+    .last {
+        width: 100%;
+        flex-direction: column-reverse;
+        /* display: block; */
+        gap: 20px;
+    }
+
+    .last-content a {
+        margin-bottom: 20px;
+    }
+}

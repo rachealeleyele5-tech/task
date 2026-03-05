@@ -1,0 +1,585 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Udemy Sans", "Noto Sans JP", Vazirmatn, "SF Pro Text", -apple-system, BlinkMacSystemFont, Roboto, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"
+    ;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    width: 100%;
+    border: 2px solid whitesmoke;
+    padding: 1rem;
+    box-shadow: 0px 0px 0px 5px whitesmoke;
+    color: gray;
+}
+
+.image img {
+    width: 90px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    gap: 1.1rem;
+    font-size: 1em;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav li {
+    list-style: none;
+    margin-top: .5rem;
+}
+
+.input {
+    border: 1px solid black;
+    width: 430px;
+    padding: .2rem;
+    margin-top: .5rem;
+    border-radius: 20px;
+}
+
+.input span {
+    align-items: center;
+    padding: .4rem;
+    font-size: 1em;
+}
+
+nav input {
+    align-items: center;
+    border: none;
+    padding: .4rem;
+    font-size: 1.1rem;
+}
+
+.icons {
+    margin: .3rem;
+    display: none;
+    color: #000;
+}
+html, body{
+    width: 100%;
+    overflow-x: hidden;
+}
+nav a {
+    border: 1px solid blueviolet;
+    padding: .6rem;
+    color: blueviolet;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.733);
+}
+
+.image1 img {
+    width: 600px;
+}
+
+.section-one {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    margin-left: 20px;
+    width: 100%;
+}
+
+.imge-context {
+    margin: 5rem;
+}
+
+.imge-context h1 {
+    width: 90%;
+    font-size: 1.8em;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.imge-context input {
+    margin-bottom: 1rem;
+    width: 350px;
+    padding: 1rem;
+    font-size: 1em;
+    color: #000;
+}
+
+.btn button {
+    width: 350px;
+    padding: .6rem;
+    font-size: 1em;
+    border-radius: 10px;
+    background-color: rgb(109, 40, 210);
+    color: #fff;
+    border: none;
+}
+
+.slot {
+    background-color: whitesmoke;
+    width: 350px;
+    height: 150px;
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: .9em;
+}
+
+.slot a {
+    color: rgb(109, 40, 210);
+}
+.foot img {
+    width: 150px;
+    color: #000;
+    /* margin-bottom: 3rem; */
+}
+
+footer {
+    color: #fff;
+    width: 100%;
+}
+
+.foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-bottom: 2px solid whitesmoke;
+    background-color: rgb(42, 43, 63);
+}
+
+.foot h1 {
+    font-size: 1.2em;
+    /* margin-bottom: 2em; */
+}
+
+.foot ul {
+    display: flex;
+    /* gap: 1rem; */
+}
+
+.foot li {
+    list-style: none;
+    gap: 1rem;
+}
+
+.foot a {
+    color: rgb(171, 153, 177);
+    text-decoration: none;
+}
+
+.foot1 {
+    padding: 20px;
+    background-color: rgb(42, 43, 63);
+}
+
+.foot1 h3 {
+    margin-bottom: 2rem;
+}
+
+.foot-contain {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    /* padding: 3rem; */
+    gap: 1.5rem;
+}
+
+.foot-contain p {
+    margin-bottom: 1.3rem;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.foot-contain a {
+    text-decoration: none;
+    color: #fff;
+    font-size: .8em;
+}
+
+.contain1 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain2 {
+    width: 90%;
+    line-height: 1.5rem;
+}
+
+.contain3 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain4 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain5 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain6 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain7 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.contain8 {
+    width: 80%;
+    line-height: 1.5rem;
+}
+
+.foot2 {
+    border-bottom: 1px solid white;
+    background-color: rgb(32, 34, 48);
+    color: #fff;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 2rem;
+    justify-content: center;
+}
+
+.foot2 p {
+    margin-bottom: 1.5rem;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+.foot2 a {
+    text-decoration: none;
+    color: #fff;
+    font-size: .8em;
+}
+
+.contact1 {
+    width: 80%;
+    line-height: 1.5em;
+}
+
+.contact2 {
+    width: 80%;
+    line-height: 1.5em;
+}
+
+.contact3 {
+    width: 80%;
+    line-height: 1.5em;
+}
+
+.contact4 {
+    width: 80%;
+    line-height: 1.5em;
+}
+
+.image3 img {
+    width: 75px;
+}
+
+.carry img {
+    width: 30px;
+}
+
+.carry {
+    color: #fff;
+}
+
+.last {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .9rem;
+    color: #fff;
+    margin: 0;
+    background-color: rgb(32, 34, 48);
+    width: 100%;
+}
+
+.last p {
+    /* color: #000; */
+    font-size: .9em;
+}
+
+.last-content a {
+    color: #fff;
+    text-decoration: none;
+    font-size: .9em;
+}
+
+.carry span {
+    font-size: .9em;
+}
+.parent {
+    position: relative;
+    z-index: 1;
+}
+
+.dropdown {
+    position: absolute;
+    display: none;
+    /* top: 30px; */
+    /* bottom: 30px; */
+}
+
+.dropdown ul {
+    display: block;
+    width: 300px;
+    background-color: whitesmoke;
+    justify-content: center;
+    padding: 20px;
+}
+.dropdown li{
+    list-style: none;
+    text-align: center;
+    font-size: 16px;
+    line-height: 20px;
+}
+.parent:hover .dropdown{
+    display: block;
+}
+.child {
+    position: relative;
+    z-index: 1;
+}
+
+.child-element {
+    position: absolute;
+    display: none;
+    margin: 0;
+    /* top: 20px; */
+}
+
+.child-element ul {
+    list-style: none;
+    display: block;
+    background-color: whitesmoke;
+    width: 300px;
+    height: 140px;
+    padding: 1rem;
+    color: #000;
+    text-align: center;
+    top: 90px;
+    padding: 10px;
+    /* bottom: 40px; */
+    font-weight: 500;
+    font-family: "Udemy Sans", "Noto Sans JP", Vazirmatn, -apple-system, BlinkMacSystemFont, Roboto, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+.child-element button{
+    margin-top: .5rem;
+    padding: .5rem;
+    border: none;
+    background-color: rgb(109, 40, 210);
+    font-family: 500;
+    border-radius: 10px;
+}
+.child-element li {
+    position: relative;
+}
+
+.child-element li:hover {
+    background-color: white;
+}
+
+.child:hover .child-element {
+    display: block;
+}
+.clap{
+    position: relative;
+    z-index: 1;
+}.drop-text{
+    position: absolute;
+    display: none;
+}
+.flex {
+    gap: 20px;
+}
+
+.flex li {
+    position: relative;
+    padding: 1rem;
+}
+
+.flex span {
+    position: absolute;
+    left: 10rem;
+}
+.drop-text ul{
+    list-style: none;
+    display: block;
+    background-color: whitesmoke;
+    width: 250px;
+    top: 3rem;
+}
+.clap:hover .drop-text{
+    display: block;
+}
+@media (max-width:525px) {
+    nav {
+        width: 100%;
+        padding: 1.2rem;
+        /* display: block; */
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .icon {
+        display: flex;
+    }
+
+    .icons {
+        display: block;
+    }
+
+    .section-one {
+        width: 100%;
+        display: block;
+    }
+
+    .imge-context h1 {
+        width: 80%;
+        text-align: center;
+        font-size: 1em;
+    }
+
+    .imge-context {
+        width: 100%;
+        /* margin: 0; */
+    }
+
+    .image1 img {
+        width: 100%;
+        justify-content: center;
+        margin: 0;
+        background-position: center;
+    }
+     .section-one {
+        width: 100vw;
+        display: block;
+    }
+
+    .imge-context h1 {
+        width: 80%;
+        text-align: center;
+        font-size: 1em;
+        font-weight: 500;
+        text-align: center;
+        width: 300px;
+    }
+
+    .imge-context {
+        width: 100%;
+        align-items: center;
+        /* margin: 30px; */
+        /* justify-content: center; */
+        /* align-items: center; */
+    }
+
+    .image1 img {
+        width: 100%;
+        justify-content: center;
+        /* margin: 0; */
+        background-position: center;
+        padding: .5rem;
+    }
+    .imge-context input{
+        width: 300px;
+        justify-content: center;
+        margin: auto;
+        /* padding: 0; */
+        /* margin: 0; */
+    }
+    .slot{
+        width: 300px;
+        margin-bottom: 5em;
+        font-size: 1.1em;
+    }
+    .btn button{
+        width: 300px;
+        margin-top: 20px;
+    }
+        footer {
+        width: 100%;
+        display: block;
+    }
+
+    .foot {
+        display: block;
+        width: 100%;
+        padding: 1rem;
+        font-size: .9em;
+    }
+    .foot h1{
+        padding-left: 12px;
+    }
+    .foot ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: .5rem;
+        padding: 20px;
+        justify-content: center;
+    }
+    .foot img{
+        width: 100px;
+    }
+    .foot-contain{
+        display: block;
+    }
+    .foot1{
+        width: 100%;
+        padding: 20px;
+    }
+    .foot1 h1{
+        width: 50%;
+        padding: 10px;
+        font-size: .8em;
+    }
+    .foot2{
+        width: 100%;
+        display: block;
+    }
+    .last{
+        width: 100%;
+        flex-direction: column-reverse;
+        /* display: block; */
+        gap: 20px;
+    }
+    .last-content a{
+        margin-bottom: 20px;
+    }
+}
+@media (max-width:350px) {
+        nav {
+        width: 100%;
+        padding: 1.2rem;
+        /* display: block; */
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .icons {
+        display: block;
+    }
+    .section-one{
+        width: 98%;
+    }
+    .imge-context h1{
+        /* width: 350px; */
+        width: 50%;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+    }
+}
